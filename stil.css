@@ -1,0 +1,20 @@
+:root {
+    --ton: 93;
+    --ana: hsl(var(--ton) 60% 35%);
+}
+
+h1, h2 {
+    color: var(--ana);
+}
+
+a {
+    color: var(--ana);
+}
+
+button {
+    background-color: var(--ana);
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+}
