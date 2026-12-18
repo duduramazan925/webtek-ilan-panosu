@@ -18,3 +18,15 @@ button {
     padding: 0.5rem 1rem;
     cursor: pointer;
 }
+#ilanlar {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1rem;
+}
+
+#ilanlar li {
+    border: 1px solid var(--ana);
+    padding: 1rem;
+}
